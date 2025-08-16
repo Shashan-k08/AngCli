@@ -1,0 +1,13 @@
+
+# Node
+node_modules
+.vscode
+.angular
+.editorconfig
+npm-debug.log
+yarn-error.log
+
+
+
+
+
